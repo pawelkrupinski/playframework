@@ -30,7 +30,7 @@ object Dependencies {
   )
 
   // Jackson 3 (tools.jackson), must match the version play-json depends on
-  val jacksonVersion  = "3.2.4"
+  val jacksonVersion  = "3.3.0"
   val jacksonDatabind = Seq("tools.jackson.core" % "jackson-databind" % jacksonVersion)
   val jacksons = Seq(
     "tools.jackson.core" % "jackson-core"
